@@ -4,10 +4,15 @@
 > contains the product overview and a high-level design only. See
 > [Source code access](#source-code-access).
 
-A multi-tenant **grounded assistant platform**. It answers only from an
-organisation's own documents, cites every statement, says so honestly when
-the documents don't hold the answer, and never shows a user anything they
-are not allowed to see.
+A multi-tenant **grounded assistant platform** that works on any sources you
+give it: HR policies, technical manuals, product docs, runbooks and, next,
+logs and live data. It answers only from those sources, cites every
+statement, says so honestly when they don't hold the answer, and never shows
+a user anything they are not allowed to see.
+
+Use cases plug in as **domain packs** (configuration, prompts and tools)
+without changing the core. Document Q&A is live; the next pack, **NetFleet**,
+covers network troubleshooting over logs and read-only live tools.
 
 > **Design principle:** the model phrases the answer; the *evidence*
 > supplies the facts. Every statement a user sees is tied to a cited source
