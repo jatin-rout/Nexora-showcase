@@ -15,8 +15,18 @@ are not allowed to see.
 
 | Document | What it covers |
 |---|---|
-| **README.md** (this file) | What the product does, results, status |
+| **README.md** (this file) | Demo video, what the product does, results, status |
 | [**docs/HLD.md**](docs/HLD.md) | High-level design overview: problem, architecture, answer flow, key design choices, roadmap |
+
+---
+
+## Demo
+
+[![Demo video: cited answers, reuse of confirmed answers, access control](demo/poster.png)](demo/nexora-demo.mp4)
+
+A 1.5-minute captioned walkthrough recorded on the running product (click the image to play): a cited answer
+written by a local model, the same question answered again from the confirmed answer in about a second at no
+cost, an Employee and an HR partner getting different answers to the same question, and the document admin view.
 
 ---
 
@@ -34,6 +44,7 @@ are not allowed to see.
 | **Live, validated streaming** | Progress shows immediately; only checked statements are streamed |
 | **Short or detailed** | Every answer can be switched between a concise and a detailed form |
 | **Feedback** | Rate each answer; a wrong answer can be retried with a stronger model |
+| **Repeat questions** | A question already confirmed as resolved is answered again from that confirmed answer in about a second, at no model cost, for people with the same access |
 | **Full record** | Every answer records what it was built from, what it cost and how long each step took |
 
 ---
@@ -82,8 +93,8 @@ run.
 
 Milestone M0 is code-complete; its final evaluation run is pending.
 
-**Next:** production sign-in, a reviewed feedback loop, reuse of confirmed
-answers, CI with evaluation gates, a network-troubleshooting domain pack,
+**Next:** production sign-in, a reviewed feedback loop, reuse for reworded
+questions once it is calibrated, CI with evaluation gates, a network-troubleshooting domain pack,
 and pooled multi-tenant hosting.
 
 ---
